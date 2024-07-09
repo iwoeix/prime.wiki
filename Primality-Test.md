@@ -16,3 +16,5 @@ int main()
     return 0;
 }
 ```
+
+For details on the algorithm, see https://ceur-ws.org/Vol-1326/020-Forisek.pdf .
